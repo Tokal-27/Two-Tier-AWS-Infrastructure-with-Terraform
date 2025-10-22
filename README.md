@@ -53,7 +53,7 @@ This project demonstrates a **Two-Tier architecture on AWS** using **Terraform**
 2. **Setup**
    ```bash
    git clone <repository-url>
-   cd DevOps-Project-11
+   cd Two-Tier AWS Infrastructure with Terraform
    terraform init
    ```
 
